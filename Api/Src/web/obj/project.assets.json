@@ -2628,32 +2628,24 @@
     ]
   },
   "packageFolders": {
-    "C:\\Users\\Abode\\.nuget\\packages\\": {},
-    "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
+    "C:\\Users\\Instruktor.P-02466.000\\.nuget\\packages\\": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\Abode\\Desktop\\TimeMangement\\Api\\Src\\web\\TimeTrackingApi.csproj",
+      "projectUniqueName": "C:\\Users\\Instruktor.P-02466.000\\Desktop\\Report Issue fix\\TimeMangement\\Api\\Src\\web\\TimeTrackingApi.csproj",
       "projectName": "TimeTrackingApi",
-      "projectPath": "C:\\Users\\Abode\\Desktop\\TimeMangement\\Api\\Src\\web\\TimeTrackingApi.csproj",
-      "packagesPath": "C:\\Users\\Abode\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\Abode\\Desktop\\TimeMangement\\Api\\Src\\web\\obj\\",
+      "projectPath": "C:\\Users\\Instruktor.P-02466.000\\Desktop\\Report Issue fix\\TimeMangement\\Api\\Src\\web\\TimeTrackingApi.csproj",
+      "packagesPath": "C:\\Users\\Instruktor.P-02466.000\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\Instruktor.P-02466.000\\Desktop\\Report Issue fix\\TimeMangement\\Api\\Src\\web\\obj\\",
       "projectStyle": "PackageReference",
-      "fallbackFolders": [
-        "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
-      ],
       "configFilePaths": [
-        "C:\\Users\\Abode\\AppData\\Roaming\\NuGet\\NuGet.Config",
-        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
-        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        "C:\\Users\\Instruktor.P-02466.000\\AppData\\Roaming\\NuGet\\NuGet.Config"
       ],
       "originalTargetFrameworks": [
         "net8.0"
       ],
       "sources": {
-        "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
-        "C:\\Program Files\\dotnet\\library-packs": {},
         "https://api.nuget.org/v3/index.json": {}
       },
       "frameworks": {
@@ -2720,7 +2712,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.100/PortableRuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.103/PortableRuntimeIdentifierGraph.json"
       }
     }
   }
